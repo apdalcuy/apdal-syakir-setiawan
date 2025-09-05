@@ -1,0 +1,1 @@
+# apdal-syakir-setiawan
